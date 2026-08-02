@@ -1,0 +1,321 @@
+{
+  "generated_at": "2026-06-29T08:48:18.635Z",
+  "topic_prefix": "sunway/fleet",
+  "users": [
+    {
+      "username": "console_admin",
+      "password": "console-admin-demo",
+      "role": "console_admin"
+    },
+    {
+      "username": "viewer_operator",
+      "password": "viewer-operator-demo",
+      "role": "viewer_operator"
+    },
+    {
+      "username": "attacker_probe",
+      "password": "attacker-probe-demo",
+      "role": "attacker_probe"
+    },
+    {
+      "username": "SWU-ACV-001",
+      "password": "SWU-ACV-001-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-001"
+    },
+    {
+      "username": "SWU-ACV-002",
+      "password": "SWU-ACV-002-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-002"
+    },
+    {
+      "username": "SWU-ACV-003",
+      "password": "SWU-ACV-003-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-003"
+    },
+    {
+      "username": "SWU-ACV-004",
+      "password": "SWU-ACV-004-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-004"
+    },
+    {
+      "username": "SWU-ACV-005",
+      "password": "SWU-ACV-005-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-005"
+    },
+    {
+      "username": "SWU-ACV-006",
+      "password": "SWU-ACV-006-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-006"
+    },
+    {
+      "username": "SWU-ACV-007",
+      "password": "SWU-ACV-007-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-007"
+    },
+    {
+      "username": "SWU-ACV-008",
+      "password": "SWU-ACV-008-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-008"
+    },
+    {
+      "username": "SWU-ACV-009",
+      "password": "SWU-ACV-009-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-009"
+    },
+    {
+      "username": "SWU-ACV-010",
+      "password": "SWU-ACV-010-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-010"
+    },
+    {
+      "username": "SWU-ACV-011",
+      "password": "SWU-ACV-011-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-011"
+    },
+    {
+      "username": "SWU-ACV-012",
+      "password": "SWU-ACV-012-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-012"
+    },
+    {
+      "username": "SWU-ACV-013",
+      "password": "SWU-ACV-013-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-013"
+    },
+    {
+      "username": "SWU-ACV-014",
+      "password": "SWU-ACV-014-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-014"
+    },
+    {
+      "username": "SWU-ACV-015",
+      "password": "SWU-ACV-015-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-015"
+    },
+    {
+      "username": "SWU-ACV-016",
+      "password": "SWU-ACV-016-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-016"
+    },
+    {
+      "username": "SWU-ACV-017",
+      "password": "SWU-ACV-017-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-017"
+    },
+    {
+      "username": "SWU-ACV-018",
+      "password": "SWU-ACV-018-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-018"
+    },
+    {
+      "username": "SWU-ACV-019",
+      "password": "SWU-ACV-019-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-019"
+    },
+    {
+      "username": "SWU-ACV-020",
+      "password": "SWU-ACV-020-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-020"
+    },
+    {
+      "username": "SWU-ACV-021",
+      "password": "SWU-ACV-021-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-021"
+    },
+    {
+      "username": "SWU-ACV-022",
+      "password": "SWU-ACV-022-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-022"
+    },
+    {
+      "username": "SWU-ACV-023",
+      "password": "SWU-ACV-023-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-023"
+    },
+    {
+      "username": "SWU-ACV-024",
+      "password": "SWU-ACV-024-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-024"
+    },
+    {
+      "username": "SWU-ACV-025",
+      "password": "SWU-ACV-025-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-025"
+    },
+    {
+      "username": "SWU-ACV-026",
+      "password": "SWU-ACV-026-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-026"
+    },
+    {
+      "username": "SWU-ACV-027",
+      "password": "SWU-ACV-027-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-027"
+    },
+    {
+      "username": "SWU-ACV-028",
+      "password": "SWU-ACV-028-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-028"
+    },
+    {
+      "username": "SWU-ACV-029",
+      "password": "SWU-ACV-029-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-029"
+    },
+    {
+      "username": "SWU-ACV-030",
+      "password": "SWU-ACV-030-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-030"
+    },
+    {
+      "username": "SWU-ACV-031",
+      "password": "SWU-ACV-031-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-031"
+    },
+    {
+      "username": "SWU-ACV-032",
+      "password": "SWU-ACV-032-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-032"
+    },
+    {
+      "username": "SWU-ACV-033",
+      "password": "SWU-ACV-033-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-033"
+    },
+    {
+      "username": "SWU-ACV-034",
+      "password": "SWU-ACV-034-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-034"
+    },
+    {
+      "username": "SWU-ACV-035",
+      "password": "SWU-ACV-035-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-035"
+    },
+    {
+      "username": "SWU-ACV-036",
+      "password": "SWU-ACV-036-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-036"
+    },
+    {
+      "username": "SWU-ACV-037",
+      "password": "SWU-ACV-037-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-037"
+    },
+    {
+      "username": "SWU-ACV-038",
+      "password": "SWU-ACV-038-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-038"
+    },
+    {
+      "username": "SWU-ACV-039",
+      "password": "SWU-ACV-039-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-039"
+    },
+    {
+      "username": "SWU-ACV-040",
+      "password": "SWU-ACV-040-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-040"
+    },
+    {
+      "username": "SWU-ACV-041",
+      "password": "SWU-ACV-041-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-041"
+    },
+    {
+      "username": "SWU-ACV-042",
+      "password": "SWU-ACV-042-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-042"
+    },
+    {
+      "username": "SWU-ACV-043",
+      "password": "SWU-ACV-043-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-043"
+    },
+    {
+      "username": "SWU-ACV-044",
+      "password": "SWU-ACV-044-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-044"
+    },
+    {
+      "username": "SWU-ACV-045",
+      "password": "SWU-ACV-045-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-045"
+    },
+    {
+      "username": "SWU-ACV-046",
+      "password": "SWU-ACV-046-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-046"
+    },
+    {
+      "username": "SWU-ACV-047",
+      "password": "SWU-ACV-047-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-047"
+    },
+    {
+      "username": "SWU-ACV-048",
+      "password": "SWU-ACV-048-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-048"
+    },
+    {
+      "username": "SWU-ACV-049",
+      "password": "SWU-ACV-049-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-049"
+    },
+    {
+      "username": "SWU-ACV-050",
+      "password": "SWU-ACV-050-demo",
+      "role": "vehicle",
+      "vehicle_id": "SWU-ACV-050"
+    }
+  ]
+}

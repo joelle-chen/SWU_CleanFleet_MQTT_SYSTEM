@@ -1,0 +1,30 @@
+{
+  "name": "brainstorm",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "security:prepare": "bash broker/scripts/provision_demo_security.sh",
+    "broker": "bash broker/scripts/run_mosquitto_demo.sh",
+    "broker:mosquitto": "bash broker/scripts/run_mosquitto_demo.sh",
+    "broker:local": "node src/local_mqtt_broker.js",
+    "start": "node src/server/index.js",
+    "dev": "node --watch src/server/index.js",
+    "sim:fleet": "node src/vehicle_fleet_sim.js",
+    "sim:vehicle": "node src/vehicle_fleet_sim.js",
+    "attack:eavesdrop:plain": "node src/attack_eavesdrop.js --mode plain",
+    "attack:eavesdrop:tls": "node src/attack_eavesdrop.js --mode tls",
+    "attack:spoof:viewer": "node src/attack_spoof.js --as viewer --type power --mode tls",
+    "attack:spoof:invalid": "node src/attack_spoof.js --as invalid --type power --mode tls",
+    "attack:dos": "node src/attack_dos.js --mode tls",
+    "metrics:collect": "node src/experiment_metrics_collector.js --mode tls",
+    "exp:suite": "node src/run_experiment_suite.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "aedes": "^0.51.3",
+    "mqtt": "^5.15.1"
+  }
+}

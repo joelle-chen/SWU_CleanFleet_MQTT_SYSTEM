@@ -1,0 +1,12 @@
+C*.log
+data/tasks.json
+data/telemetry.json
+data_demo/
+broker/certs/**/*.crt
+broker/certs/**/*.csr
+broker/certs/**/*.key
+broker/certs/**/*.srl
+node_modules/
+package-lock.json
+.DS_Store
+experiments/

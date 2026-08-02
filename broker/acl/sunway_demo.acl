@@ -1,0 +1,316 @@
+# Auto-generated Sunway University demo ACL
+# Rebuild with: node broker/scripts/build_security_artifacts.mjs
+
+user console_admin
+topic read sunway/fleet/+/telemetry
+topic read sunway/fleet/+/status
+topic read sunway/fleet/+/event
+topic write sunway/fleet/+/cmd/#
+
+user viewer_operator
+topic read sunway/fleet/+/telemetry
+topic read sunway/fleet/+/status
+topic read sunway/fleet/+/event
+
+user attacker_probe
+# No topic permissions on purpose: used for blocked publish demonstrations
+
+user SWU-ACV-001
+topic read sunway/fleet/SWU-ACV-001/cmd/#
+topic write sunway/fleet/SWU-ACV-001/telemetry
+topic write sunway/fleet/SWU-ACV-001/status
+topic write sunway/fleet/SWU-ACV-001/event
+
+user SWU-ACV-002
+topic read sunway/fleet/SWU-ACV-002/cmd/#
+topic write sunway/fleet/SWU-ACV-002/telemetry
+topic write sunway/fleet/SWU-ACV-002/status
+topic write sunway/fleet/SWU-ACV-002/event
+
+user SWU-ACV-003
+topic read sunway/fleet/SWU-ACV-003/cmd/#
+topic write sunway/fleet/SWU-ACV-003/telemetry
+topic write sunway/fleet/SWU-ACV-003/status
+topic write sunway/fleet/SWU-ACV-003/event
+
+user SWU-ACV-004
+topic read sunway/fleet/SWU-ACV-004/cmd/#
+topic write sunway/fleet/SWU-ACV-004/telemetry
+topic write sunway/fleet/SWU-ACV-004/status
+topic write sunway/fleet/SWU-ACV-004/event
+
+user SWU-ACV-005
+topic read sunway/fleet/SWU-ACV-005/cmd/#
+topic write sunway/fleet/SWU-ACV-005/telemetry
+topic write sunway/fleet/SWU-ACV-005/status
+topic write sunway/fleet/SWU-ACV-005/event
+
+user SWU-ACV-006
+topic read sunway/fleet/SWU-ACV-006/cmd/#
+topic write sunway/fleet/SWU-ACV-006/telemetry
+topic write sunway/fleet/SWU-ACV-006/status
+topic write sunway/fleet/SWU-ACV-006/event
+
+user SWU-ACV-007
+topic read sunway/fleet/SWU-ACV-007/cmd/#
+topic write sunway/fleet/SWU-ACV-007/telemetry
+topic write sunway/fleet/SWU-ACV-007/status
+topic write sunway/fleet/SWU-ACV-007/event
+
+user SWU-ACV-008
+topic read sunway/fleet/SWU-ACV-008/cmd/#
+topic write sunway/fleet/SWU-ACV-008/telemetry
+topic write sunway/fleet/SWU-ACV-008/status
+topic write sunway/fleet/SWU-ACV-008/event
+
+user SWU-ACV-009
+topic read sunway/fleet/SWU-ACV-009/cmd/#
+topic write sunway/fleet/SWU-ACV-009/telemetry
+topic write sunway/fleet/SWU-ACV-009/status
+topic write sunway/fleet/SWU-ACV-009/event
+
+user SWU-ACV-010
+topic read sunway/fleet/SWU-ACV-010/cmd/#
+topic write sunway/fleet/SWU-ACV-010/telemetry
+topic write sunway/fleet/SWU-ACV-010/status
+topic write sunway/fleet/SWU-ACV-010/event
+
+user SWU-ACV-011
+topic read sunway/fleet/SWU-ACV-011/cmd/#
+topic write sunway/fleet/SWU-ACV-011/telemetry
+topic write sunway/fleet/SWU-ACV-011/status
+topic write sunway/fleet/SWU-ACV-011/event
+
+user SWU-ACV-012
+topic read sunway/fleet/SWU-ACV-012/cmd/#
+topic write sunway/fleet/SWU-ACV-012/telemetry
+topic write sunway/fleet/SWU-ACV-012/status
+topic write sunway/fleet/SWU-ACV-012/event
+
+user SWU-ACV-013
+topic read sunway/fleet/SWU-ACV-013/cmd/#
+topic write sunway/fleet/SWU-ACV-013/telemetry
+topic write sunway/fleet/SWU-ACV-013/status
+topic write sunway/fleet/SWU-ACV-013/event
+
+user SWU-ACV-014
+topic read sunway/fleet/SWU-ACV-014/cmd/#
+topic write sunway/fleet/SWU-ACV-014/telemetry
+topic write sunway/fleet/SWU-ACV-014/status
+topic write sunway/fleet/SWU-ACV-014/event
+
+user SWU-ACV-015
+topic read sunway/fleet/SWU-ACV-015/cmd/#
+topic write sunway/fleet/SWU-ACV-015/telemetry
+topic write sunway/fleet/SWU-ACV-015/status
+topic write sunway/fleet/SWU-ACV-015/event
+
+user SWU-ACV-016
+topic read sunway/fleet/SWU-ACV-016/cmd/#
+topic write sunway/fleet/SWU-ACV-016/telemetry
+topic write sunway/fleet/SWU-ACV-016/status
+topic write sunway/fleet/SWU-ACV-016/event
+
+user SWU-ACV-017
+topic read sunway/fleet/SWU-ACV-017/cmd/#
+topic write sunway/fleet/SWU-ACV-017/telemetry
+topic write sunway/fleet/SWU-ACV-017/status
+topic write sunway/fleet/SWU-ACV-017/event
+
+user SWU-ACV-018
+topic read sunway/fleet/SWU-ACV-018/cmd/#
+topic write sunway/fleet/SWU-ACV-018/telemetry
+topic write sunway/fleet/SWU-ACV-018/status
+topic write sunway/fleet/SWU-ACV-018/event
+
+user SWU-ACV-019
+topic read sunway/fleet/SWU-ACV-019/cmd/#
+topic write sunway/fleet/SWU-ACV-019/telemetry
+topic write sunway/fleet/SWU-ACV-019/status
+topic write sunway/fleet/SWU-ACV-019/event
+
+user SWU-ACV-020
+topic read sunway/fleet/SWU-ACV-020/cmd/#
+topic write sunway/fleet/SWU-ACV-020/telemetry
+topic write sunway/fleet/SWU-ACV-020/status
+topic write sunway/fleet/SWU-ACV-020/event
+
+user SWU-ACV-021
+topic read sunway/fleet/SWU-ACV-021/cmd/#
+topic write sunway/fleet/SWU-ACV-021/telemetry
+topic write sunway/fleet/SWU-ACV-021/status
+topic write sunway/fleet/SWU-ACV-021/event
+
+user SWU-ACV-022
+topic read sunway/fleet/SWU-ACV-022/cmd/#
+topic write sunway/fleet/SWU-ACV-022/telemetry
+topic write sunway/fleet/SWU-ACV-022/status
+topic write sunway/fleet/SWU-ACV-022/event
+
+user SWU-ACV-023
+topic read sunway/fleet/SWU-ACV-023/cmd/#
+topic write sunway/fleet/SWU-ACV-023/telemetry
+topic write sunway/fleet/SWU-ACV-023/status
+topic write sunway/fleet/SWU-ACV-023/event
+
+user SWU-ACV-024
+topic read sunway/fleet/SWU-ACV-024/cmd/#
+topic write sunway/fleet/SWU-ACV-024/telemetry
+topic write sunway/fleet/SWU-ACV-024/status
+topic write sunway/fleet/SWU-ACV-024/event
+
+user SWU-ACV-025
+topic read sunway/fleet/SWU-ACV-025/cmd/#
+topic write sunway/fleet/SWU-ACV-025/telemetry
+topic write sunway/fleet/SWU-ACV-025/status
+topic write sunway/fleet/SWU-ACV-025/event
+
+user SWU-ACV-026
+topic read sunway/fleet/SWU-ACV-026/cmd/#
+topic write sunway/fleet/SWU-ACV-026/telemetry
+topic write sunway/fleet/SWU-ACV-026/status
+topic write sunway/fleet/SWU-ACV-026/event
+
+user SWU-ACV-027
+topic read sunway/fleet/SWU-ACV-027/cmd/#
+topic write sunway/fleet/SWU-ACV-027/telemetry
+topic write sunway/fleet/SWU-ACV-027/status
+topic write sunway/fleet/SWU-ACV-027/event
+
+user SWU-ACV-028
+topic read sunway/fleet/SWU-ACV-028/cmd/#
+topic write sunway/fleet/SWU-ACV-028/telemetry
+topic write sunway/fleet/SWU-ACV-028/status
+topic write sunway/fleet/SWU-ACV-028/event
+
+user SWU-ACV-029
+topic read sunway/fleet/SWU-ACV-029/cmd/#
+topic write sunway/fleet/SWU-ACV-029/telemetry
+topic write sunway/fleet/SWU-ACV-029/status
+topic write sunway/fleet/SWU-ACV-029/event
+
+user SWU-ACV-030
+topic read sunway/fleet/SWU-ACV-030/cmd/#
+topic write sunway/fleet/SWU-ACV-030/telemetry
+topic write sunway/fleet/SWU-ACV-030/status
+topic write sunway/fleet/SWU-ACV-030/event
+
+user SWU-ACV-031
+topic read sunway/fleet/SWU-ACV-031/cmd/#
+topic write sunway/fleet/SWU-ACV-031/telemetry
+topic write sunway/fleet/SWU-ACV-031/status
+topic write sunway/fleet/SWU-ACV-031/event
+
+user SWU-ACV-032
+topic read sunway/fleet/SWU-ACV-032/cmd/#
+topic write sunway/fleet/SWU-ACV-032/telemetry
+topic write sunway/fleet/SWU-ACV-032/status
+topic write sunway/fleet/SWU-ACV-032/event
+
+user SWU-ACV-033
+topic read sunway/fleet/SWU-ACV-033/cmd/#
+topic write sunway/fleet/SWU-ACV-033/telemetry
+topic write sunway/fleet/SWU-ACV-033/status
+topic write sunway/fleet/SWU-ACV-033/event
+
+user SWU-ACV-034
+topic read sunway/fleet/SWU-ACV-034/cmd/#
+topic write sunway/fleet/SWU-ACV-034/telemetry
+topic write sunway/fleet/SWU-ACV-034/status
+topic write sunway/fleet/SWU-ACV-034/event
+
+user SWU-ACV-035
+topic read sunway/fleet/SWU-ACV-035/cmd/#
+topic write sunway/fleet/SWU-ACV-035/telemetry
+topic write sunway/fleet/SWU-ACV-035/status
+topic write sunway/fleet/SWU-ACV-035/event
+
+user SWU-ACV-036
+topic read sunway/fleet/SWU-ACV-036/cmd/#
+topic write sunway/fleet/SWU-ACV-036/telemetry
+topic write sunway/fleet/SWU-ACV-036/status
+topic write sunway/fleet/SWU-ACV-036/event
+
+user SWU-ACV-037
+topic read sunway/fleet/SWU-ACV-037/cmd/#
+topic write sunway/fleet/SWU-ACV-037/telemetry
+topic write sunway/fleet/SWU-ACV-037/status
+topic write sunway/fleet/SWU-ACV-037/event
+
+user SWU-ACV-038
+topic read sunway/fleet/SWU-ACV-038/cmd/#
+topic write sunway/fleet/SWU-ACV-038/telemetry
+topic write sunway/fleet/SWU-ACV-038/status
+topic write sunway/fleet/SWU-ACV-038/event
+
+user SWU-ACV-039
+topic read sunway/fleet/SWU-ACV-039/cmd/#
+topic write sunway/fleet/SWU-ACV-039/telemetry
+topic write sunway/fleet/SWU-ACV-039/status
+topic write sunway/fleet/SWU-ACV-039/event
+
+user SWU-ACV-040
+topic read sunway/fleet/SWU-ACV-040/cmd/#
+topic write sunway/fleet/SWU-ACV-040/telemetry
+topic write sunway/fleet/SWU-ACV-040/status
+topic write sunway/fleet/SWU-ACV-040/event
+
+user SWU-ACV-041
+topic read sunway/fleet/SWU-ACV-041/cmd/#
+topic write sunway/fleet/SWU-ACV-041/telemetry
+topic write sunway/fleet/SWU-ACV-041/status
+topic write sunway/fleet/SWU-ACV-041/event
+
+user SWU-ACV-042
+topic read sunway/fleet/SWU-ACV-042/cmd/#
+topic write sunway/fleet/SWU-ACV-042/telemetry
+topic write sunway/fleet/SWU-ACV-042/status
+topic write sunway/fleet/SWU-ACV-042/event
+
+user SWU-ACV-043
+topic read sunway/fleet/SWU-ACV-043/cmd/#
+topic write sunway/fleet/SWU-ACV-043/telemetry
+topic write sunway/fleet/SWU-ACV-043/status
+topic write sunway/fleet/SWU-ACV-043/event
+
+user SWU-ACV-044
+topic read sunway/fleet/SWU-ACV-044/cmd/#
+topic write sunway/fleet/SWU-ACV-044/telemetry
+topic write sunway/fleet/SWU-ACV-044/status
+topic write sunway/fleet/SWU-ACV-044/event
+
+user SWU-ACV-045
+topic read sunway/fleet/SWU-ACV-045/cmd/#
+topic write sunway/fleet/SWU-ACV-045/telemetry
+topic write sunway/fleet/SWU-ACV-045/status
+topic write sunway/fleet/SWU-ACV-045/event
+
+user SWU-ACV-046
+topic read sunway/fleet/SWU-ACV-046/cmd/#
+topic write sunway/fleet/SWU-ACV-046/telemetry
+topic write sunway/fleet/SWU-ACV-046/status
+topic write sunway/fleet/SWU-ACV-046/event
+
+user SWU-ACV-047
+topic read sunway/fleet/SWU-ACV-047/cmd/#
+topic write sunway/fleet/SWU-ACV-047/telemetry
+topic write sunway/fleet/SWU-ACV-047/status
+topic write sunway/fleet/SWU-ACV-047/event
+
+user SWU-ACV-048
+topic read sunway/fleet/SWU-ACV-048/cmd/#
+topic write sunway/fleet/SWU-ACV-048/telemetry
+topic write sunway/fleet/SWU-ACV-048/status
+topic write sunway/fleet/SWU-ACV-048/event
+
+user SWU-ACV-049
+topic read sunway/fleet/SWU-ACV-049/cmd/#
+topic write sunway/fleet/SWU-ACV-049/telemetry
+topic write sunway/fleet/SWU-ACV-049/status
+topic write sunway/fleet/SWU-ACV-049/event
+
+user SWU-ACV-050
+topic read sunway/fleet/SWU-ACV-050/cmd/#
+topic write sunway/fleet/SWU-ACV-050/telemetry
+topic write sunway/fleet/SWU-ACV-050/status
+topic write sunway/fleet/SWU-ACV-050/event
